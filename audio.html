@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Voice For You 💗</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fffafd, #f5efff, #fff8fc);
+            font-family: Georgia, serif;
+            text-align: center;
+        }
+
+        .box {
+            background: white;
+            padding: 35px;
+            border-radius: 25px;
+            box-shadow: 0 5px 25px #d9c3e8;
+            max-width: 320px;
+        }
+
+        h1 {
+            color: #9b70b5;
+        }
+
+        p {
+            color: #80658d;
+        }
+
+        button {
+            background: #b58acb;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>A Little Surprise For You 💗</h1>
+        <p>Some words are special when they come from the heart. 🥹</p>
+
+        <audio id="myAudio" src="assets/audio/birthday-voice.mp3"></audio>
+
+        <button onclick="playAudio()">Play My Voice 🎧</button>
+    </div>
+
+    <script>
+        function playAudio() {
+            const audio = document.getElementById("myAudio");
+            audio.play();
+        }
+    </script>
+
+</body>
+</html>

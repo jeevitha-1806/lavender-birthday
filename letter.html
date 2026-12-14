@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>A Letter From My Heart 💜</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        body {
+            min-height: 100vh;
+            padding: 60px 0;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+
+        .birthday-container {
+            position: relative;
+            max-width: 750px;
+            width: 90%;
+            text-align: center;
+            padding: 75px 35px 65px;
+            margin: auto;
+
+            background: linear-gradient(
+                145deg,
+                #563c60,
+                #382442,
+                #63476b
+            );
+
+            border: 2px solid #c9a9df;
+            border-radius: 22px;
+
+            box-shadow:
+                0 20px 50px rgba(55, 32, 65, 0.3),
+                0 0 30px rgba(180, 145, 210, 0.2);
+        }
+
+        /* FOUR CORNER EMOJIS */
+
+        .butterfly,
+        .evil-eye,
+        .diamond,
+        .hug {
+            position: absolute;
+            font-size: 32px;
+            z-index: 10;
+
+            animation: floatEmoji 3s ease-in-out infinite;
+        }
+
+        /* Top Left */
+
+        .butterfly {
+            top: 18px;
+            left: 20px;
+        }
+
+        /* Top Right */
+
+        .evil-eye {
+            top: 18px;
+            right: 20px;
+        }
+
+        /* Bottom Left */
+
+        .diamond {
+            bottom: 18px;
+            left: 20px;
+        }
+
+        /* Bottom Right */
+
+        .hug {
+            bottom: 18px;
+            right: 20px;
+        }
+
+        /* Floating Animation */
+
+        @keyframes floatEmoji {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-8px);
+            }
+        }
+
+        /* LETTER HEADING */
+
+        .birthday-container h3 {
+            color: #d9c2e9;
+            letter-spacing: 2px;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .birthday-container h1 {
+            color: #fff2e8;
+            font-size: 38px;
+            font-weight: normal;
+        }
+
+        .birthday-container h2 {
+            color: #e9c9ed;
+            margin-top: 30px;
+            font-weight: normal;
+        }
+
+        .birthday-image {
+            font-size: 45px;
+            margin: 25px 0;
+        }
+
+        /* LETTER CONTENT */
+
+        .letter-content {
+            text-align: center;
+            line-height: 2;
+            color: #f8edf5;
+            font-size: 15px;
+            margin-top: 25px;
+        }
+
+        .letter-content p {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .letter-content strong {
+            color: #f0d5ff;
+            font-weight: 700;
+            text-shadow: 0 0 12px #c69be8;
+        }
+
+        .letter-divider {
+            color: #e4baff;
+            font-size: 20px;
+            margin: 20px 0 30px;
+            letter-spacing: 8px;
+            text-shadow: 0 0 12px #d9aaff;
+        }
+
+        /* BUTTON */
+
+        .birthday-container button {
+            margin-top: 30px;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 30px;
+
+            background: linear-gradient(
+                135deg,
+                #f8e7f5,
+                #e5c9ef
+            );
+
+            color: #493052;
+            font-size: 14px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .birthday-container button:hover {
+            transform: translateY(-4px);
+            background: #fff4fb;
+        }
+
+        footer {
+            color: #dfc9eb;
+            margin-top: 30px;
+            font-size: 13px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 480px) {
+
+            .birthday-container {
+                padding: 65px 20px;
+            }
+
+            .letter-content {
+                font-size: 14px;
+            }
+
+            .birthday-container h1 {
+                font-size: 29px;
+            }
+
+            .butterfly,
+            .evil-eye,
+            .diamond,
+            .hug {
+                font-size: 25px;
+            }
+
+            .butterfly {
+                top: 12px;
+                left: 12px;
+            }
+
+            .evil-eye {
+                top: 12px;
+                right: 12px;
+            }
+
+            .diamond {
+                bottom: 12px;
+                left: 12px;
+            }
+
+            .hug {
+                bottom: 12px;
+                right: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div id="sparkles"></div>
+
+    <div class="birthday-container">
+
+        <!-- FOUR CORNER EMOJIS -->
+
+        <div class="butterfly">🦋</div>
+
+        <div class="evil-eye">🧿</div>
+
+        <div class="diamond">💎</div>
+
+        <div class="hug">🫂</div>
+
+        <h3>A Little Something From My Heart 💌</h3>
+
+        <h1>Dear Bestie 💜</h1>
+
+        <div class="birthday-image">💌</div>
+
+        <div class="letter-content">
+
+            <p>
+                Happy Birthday to my favourite girl! 🥹💗🎂
+            </p>
+
+            <div class="letter-divider"></div>
+
+            <p>
+                I don't know how to put all my feelings into words,
+                but I just want you to know how special you are to me. 🥺💜
+            </p>
+
+            <p>
+                From the very first day I saw you,
+                I had a little wish in my heart.
+                I wanted to talk to you, become friends with you
+                and somehow make you my best friend. 🌸🦋
+            </p>
+
+            <p>
+                I don't know why, but I genuinely wished
+                that YOU would become that special person in my life.
+                And today, I'm so happy that the wish I once had
+                has actually come true. 🥹💞
+            </p>
+
+            <p>
+                You always tease me by saying,
+                "She's the one you wished for, right?
+                Then go and stay with her.
+                Why are you talking to me?
+                Don't talk to me!" 😂🤭
+            </p>
+
+            <p>
+                I know you say all these things playfully,
+                but I want you to know something.
+                From the beginning, I really wanted
+                to become friends with YOU.
+                I wanted you to be my best friend.
+                And I'm so happy that I got you. 🫂💗
+            </p>
+
+            <p>
+                Sometimes I wonder how much I actually love you.
+                If someone asks me how much you mean to me,
+                I honestly don't know what to say.
+                There are some feelings that words can never explain,
+                and my love for our friendship is one of them. 🥹❤️
+            </p>
+
+            <div class="letter-divider"></div>
+
+            <p>
+                Yes, I get angry with you a lot.
+                But the truth is, I don't always know
+                how to express my anger.
+                I just become silent.
+                Sometimes I expect you to understand
+                what is going on inside my mind
+                without me saying anything. 🥺
+            </p>
+
+            <p>
+                And the funniest thing is,
+                we're both exactly the same!
+                Sometimes you get angry,
+                sometimes I get angry.
+                Sometimes we both stay silent
+                and wait for the other person to talk first. 😂🙈
+            </p>
+
+            <p>
+                But no matter what happens,
+                somehow one of us always comes back.
+                Sometimes I say sorry first,
+                and sometimes you come back and say sorry.
+                Those little moments may look simple,
+                but they mean so much to me. 🫂💜
+            </p>
+
+            <p>
+                We may fight over silly things,
+                misunderstand each other,
+                get angry and stop talking for a while.
+                But even after all that,
+                I never want to lose this friendship. 🥹🤍
+            </p>
+
+            <div class="letter-divider"></div>
+
+            <p>
+                Thank you for every little laugh,
+                every silly conversation,
+                every unforgettable moment
+                and for simply being YOU. 🥰💗
+            </p>
+
+            <p>
+                Thank you for being a part of my life.
+                Thank you for making ordinary days special.
+                Thank you for all those little memories
+                that I will always keep close to my heart. 📸✨
+            </p>
+
+            <p>
+                I may not express everything properly.
+                I may not tell you every day how much I care.
+                Sometimes I may act like I'm not bothered,
+                but deep inside, you mean a lot to me. 🥺💞
+            </p>
+
+            <p>
+                Please don't ever think that
+                our little fights matter more than our friendship.
+                No matter how many times we argue,
+                my place for you in my heart will always be special. ❤️🫂
+            </p>
+
+            <p>
+                I don't expect us to be perfect.
+                I don't expect us to agree on everything.
+                I just want us to understand each other,
+                forgive each other and never give up on our bond. 🤝💜
+            </p>
+
+            <p>
+                Please stay with me just like this.
+                Don't go anywhere leaving me behind.
+                I want you beside me through all the stages of life.
+                I want us to share more happiness,
+                more laughter, more silly fights
+                and countless beautiful memories. 🥹🫶
+            </p>
+
+            <p>
+                Even if life gets busy,
+                even if things change around us,
+                I hope we never become strangers.
+                I hope we always find our way back to each other. ♾️💗
+            </p>
+
+            <div class="letter-divider"></div>
+
+            <p>
+                On your special day, I wish you
+                endless happiness, peaceful days,
+                unlimited success and all the love
+                your heart deserves. 🎂🎀💐
+            </p>
+
+            <p>
+                I hope every dream you have comes true.
+                I hope you always have reasons to smile.
+                I hope life gives you everything beautiful
+                because you genuinely deserve it. 🌷✨
+            </p>
+
+            <p>
+                Never stop smiling.
+                Never stop dreaming.
+                And never forget how precious you are! 🥹💖
+            </p>
+
+            <p>
+                I don't know what the future holds,
+                but I really wish it gives us
+                many more years of friendship,
+                countless memories and endless reasons to laugh. 🦋💜
+            </p>
+
+            <p>
+                You are not just a friend.
+                You are someone I wished for,
+                someone I prayed would become my best friend,
+                and someone I'm truly lucky to have. 🥺❤️
+            </p>
+
+            <p>
+                If I could go back to the first day I saw you,
+                I would still wish for the same thing:
+                "I hope she becomes my best friend." 🌸
+            </p>
+
+            <p>
+                And if I get to choose again,
+                I would choose you as my best friend
+                all over again. 💜🫂
+            </p>
+
+            <p>
+                Happy Birthday once again,
+                my favourite person! 🫂🎂💗
+            </p>
+
+            <div class="letter-divider"></div>
+
+            <p>
+                <strong>
+                    Please stay. Don't change. Don't leave.
+                    Let's stay like this forever. 🥹💗
+                </strong>
+            </p>
+
+        </div>
+
+        <h2>Forever & Always! 🦋</h2>
+
+        <div class="birthday-image">💗</div>
+
+        <p style="text-align: center; color: #f8edf5;">
+            With all my love, hugs and care. 💕
+            <br><br>
+            Your forever bestie! 🫂
+        </p>
+
+        <button onclick="window.location.href='memories.html'">
+            Let's Relive Our Memories 📸
+        </button>
+
+        <footer>Some bonds are truly special 💜</footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
